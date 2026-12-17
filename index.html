@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебное портфолио Евы Макоско — веб-дизайн, учебные работы и проекты.">
+  <meta name="theme-color" content="#f8f7fc">
+  <title>Ева Макоско — портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="На главную">
+      <span class="brand-mark">Е</span><span>eva<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Основная навигация">
+      <a href="#about">Обо мне</a>
+      <a href="#works">Работы</a>
+      <a href="#blender">Blender</a>
+      <a href="#figma">Figma</a>
+      <a href="#ux">UX/UI</a>
+      <a href="#technology">Технологии</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему">
+      <span class="theme-icon">☾</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero page-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> УЧЕБНОЕ ПОРТФОЛИО · 2026</div>
+        <h1>Создаю цифровые<br><em>впечатления.</em></h1>
+        <p class="hero-lead">Привет, я Ева Макоско — студентка специальности «Веб-дизайн». Изучаю визуальное оформление, проектирование интерфейсов и веб-разработку.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#works">Смотреть работы <span>↗</span></a>
+          <a class="button button-quiet" href="#about">О портфолио</a>
+        </div>
+        <div class="hero-meta">
+          <span>HTML / CSS / JAVASCRIPT</span>
+          <span>АСТАНА, КАЗАХСТАН</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Абстрактная иллюстрация веб-дизайна">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="visual-window">
+          <div class="window-bar"><i></i><i></i><i></i><span>my portfolio</span></div>
+          <div class="window-content">
+            <div class="window-avatar">Е</div>
+            <div class="window-lines"><b></b><i></i><i></i></div>
+            <div class="window-pills"><span>DESIGN</span><span>CODE</span></div>
+            <div class="window-grid"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <span class="float-note note-top">✳ creative process</span>
+        <span class="float-note note-bottom">learning by doing</span>
+        <span class="visual-spark">✦</span>
+      </div>
+    </section>
+
+    <section class="section page-wrap about-section" id="about">
+      <div class="section-label">01 <span>ЗНАКОМСТВО</span></div>
+      <div class="about-grid">
+        <div>
+          <h2>Немного<br>обо <em>мне</em></h2>
+          <div class="about-stamp">WD<br><b>01—35</b></div>
+        </div>
+        <div class="about-copy">
+          <p class="lead-paragraph">Меня зовут Ева Макоско. Я обучаюсь по специальности «Веб-дизайн» и постепенно развиваю навыки создания сайтов и цифровых интерфейсов.</p>
+          <p>В этом портфолио собраны учебные материалы, практические разборы и примеры проектирования. Я уделяю внимание не только внешнему виду, но и тому, насколько понятным и удобным получается взаимодействие с сайтом.</p>
+          <p>Портфолио показывает мой учебный процесс: от изучения компьютерного оборудования и основ веб-разработки до построения структуры, визуальной системы и интерактивных элементов.</p>
+          <div class="about-tags">
+            <span>Веб-дизайн</span>
+            <span>UI / UX</span>
+            <span>Вёрстка</span>
+            <span>Прототипирование</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section works-section" id="works">
+      <div class="page-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-label">02 <span>УЧЕБНЫЕ РАБОТЫ</span></div>
+            <h2>Практика и <em>результаты</em></h2>
+          </div>
+          <p>Материалы распределены по темам. Используйте поиск и фильтры, чтобы быстро найти нужную работу.</p>
+        </div>
+        <div class="work-tools">
+          <label class="search-box">
+            <span>⌕</span>
+            <input id="workSearch" type="search" placeholder="Найти учебную работу…" aria-label="Поиск учебных работ">
+          </label>
+          <div class="filter-list" id="workFilters">
+            <button class="filter-chip active" type="button" data-filter="all">Все работы</button>
+            <button class="filter-chip" type="button" data-filter="safety">Безопасность</button>
+            <button class="filter-chip" type="button" data-filter="hardware">Оборудование</button>
+            <button class="filter-chip" type="button" data-filter="diagnostics">Диагностика</button>
+          </div>
+        </div>
+        <div class="work-count">
+          <span id="workCount">25 материалов</span>
+          <span>ОТКРОЙТЕ КАРТОЧКУ ДЛЯ ПОДРОБНОГО РАЗБОРА</span>
+        </div>
+        <div class="work-grid" id="workGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section page-wrap" id="blender">
+      <div class="section-heading">
+        <div>
+          <div class="section-label">03 <span>3D-ПРАКТИКА</span></div>
+          <h2>Мир в <em>Blender</em></h2>
+        </div>
+        <p>Объёмные интерактивные модели. Зажми левую кнопку мыши и двигай, чтобы рассмотреть объект со всех сторон. Колёсико мыши — приблизить или отдалить.</p>
+      </div>
+      <div class="blender-grid interactive-blender-grid">
+        <article class="blender-card">
+          <div class="blender-canvas-wrap">
+            <canvas id="model-cup" aria-label="Интерактивная 3D-модель чашки"></canvas>
+            <span class="rotate-hint">↻ Вращай мышкой</span>
+          </div>
+          <div class="blender-info">
+            <div class="card-kicker">3D MODEL / 01</div>
+            <h3>Минималистичная чашка</h3>
+            <p>Объёмная модель чашки с полым корпусом, ручкой и блюдцем.</p>
+            <small>Инструменты: Mesh, Cylinder, Torus, Extrude, Bevel и материалы.</small>
+          </div>
+        </article>
+        <article class="blender-card">
+          <div class="blender-canvas-wrap">
+            <canvas id="model-room" aria-label="Интерактивная 3D-модель комнаты"></canvas>
+            <span class="rotate-hint">↻ Вращай мышкой</span>
+          </div>
+          <div class="blender-info">
+            <div class="card-kicker">3D SCENE / 02</div>
+            <h3>Небольшая комната</h3>
+            <p>Интерьерная композиция с полом, стенами, столом, креслом и торшером.</p>
+            <small>Инструменты: Cube, Bevel, материалы, источники света и камера.</small>
+          </div>
+        </article>
+        <article class="blender-card">
+          <div class="blender-canvas-wrap">
+            <canvas id="model-donut" aria-label="Интерактивная 3D-модель пончика"></canvas>
+            <span class="rotate-hint">↻ Вращай мышкой</span>
+          </div>
+          <div class="blender-info">
+            <div class="card-kicker">3D OBJECT / 03</div>
+            <h3>Пончик с глазурью</h3>
+            <p>Сладкая 3D-модель с объёмным тестом, цветной глазурью и посыпкой.</p>
+            <small>Инструменты: Torus, Mesh, материалы, геометрия и освещение.</small>
+          </div>
+        </article>
+      </div>
+      <p class="section-footnote">Это интерактивные 3D-демонстрации на сайте, а не файлы .blend. Для отчёта по Blender добавь собственные скриншоты моделей из программы.</p>
+    </section>
+
+    <section class="section figma-section" id="figma">
+      <div class="page-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-label">04 <span>ПРОТОТИПИРОВАНИЕ</span></div>
+            <h2>Идеи в <em>Figma</em></h2>
+          </div>
+          <p>Три концепции интерфейсов с интерактивными сценариями. Переключайте экраны и проверяйте логику переходов.</p>
+        </div>
+        <div class="prototype-layout">
+          <div class="prototype-sidebar">
+            <div class="sidebar-caption">ВЫБЕРИТЕ ПРОЕКТ</div>
+            <button class="prototype-tab active" type="button" data-prototype="coffee">
+              <span>01</span><b>Mellow Coffee</b><small>Сервис заказа кофе</small>
+            </button>
+            <button class="prototype-tab" type="button" data-prototype="books">
+              <span>02</span><b>Books Store</b><small>Интернет-магазин книг</small>
+            </button>
+            <button class="prototype-tab" type="button" data-prototype="study">
+              <span>03</span><b>Study Space</b><small>Образовательная платформа</small>
+            </button>
+          </div>
+          <div class="prototype-stage">
+            <div class="prototype-toolbar">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <b id="prototypeName">MELLOW COFFEE</b>
+              <span id="prototypeStep">ЭКРАН 01 / 03</span>
+            </div>
+            <div class="prototype-screen" id="prototypeScreen"></div>
+            <div class="prototype-footer">
+              <span id="prototypeDescription">Сценарий: выбор напитка и оформление заказа.</span>
+              <div>
+                <button class="outline-button" id="prototypePrev" type="button" disabled aria-label="Предыдущий экран">←</button>
+                <button class="outline-button" id="prototypeNext" type="button" aria-label="Следующий экран">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="section-footnote">Интерактивные концепции представлены в портфолио как демонстрация пользовательских сценариев. Ссылки на опубликованные файлы Figma можно добавить после загрузки собственных прототипов.</p>
+      </div>
+    </section>
+
+    <section class="section page-wrap" id="ux">
+      <div class="section-label">05 <span>ПОДХОД К ДИЗАЙНУ</span></div>
+      <div class="section-heading">
+        <h2>Принципы <em>UX/UI</em></h2>
+        <p>Решения, которые помогают сделать интерфейс понятным, последовательным и удобным.</p>
+      </div>
+      <div class="principle-grid">
+        <article><span>01</span><h3>Визуальная иерархия</h3><p>Размеры заголовков, расположение блоков и акцентные элементы помогают сначала увидеть главное. На сайте заголовки разделов заметнее поясняющего текста.</p></article>
+        <article><span>02</span><h3>Контрастность</h3><p>Контраст текста и фона поддерживает читаемость. Основной текст не теряется на светлых поверхностях, а кнопки выделяются цветом.</p></article>
+        <article><span>03</span><h3>Единообразие</h3><p>Повторяющиеся формы кнопок, карточек, полей и отступов создают единую визуальную систему на всех разделах.</p></article>
+        <article><span>04</span><h3>Понятная навигация</h3><p>Меню ведёт к основным разделам, а поиск и фильтры помогают быстрее находить материалы по нужной теме.</p></article>
+        <article><span>05</span><h3>Обратная связь</h3><p>После отправки формы пользователь получает сообщение о результате. Кнопки и переключатели показывают своё активное состояние.</p></article>
+        <article><span>06</span><h3>Адаптивность</h3><p>Сетка карточек и навигация перестраиваются под ширину экрана, чтобы сайт оставался удобным на телефоне.</p></article>
+      </div>
+    </section>
+
+    <section class="section tech-section" id="technology">
+      <div class="page-wrap">
+        <div class="section-label">06 <span>ВЕБ-РАЗРАБОТКА</span></div>
+        <h2>Технологии <em>сайта</em></h2>
+        <div class="technology-grid">
+          <article class="technology-card">
+            <div class="technology-icon html-icon">5</div>
+            <div class="technology-name">HTML</div>
+            <h3>Структура страницы</h3>
+            <p>HTML задаёт смысловую структуру и размещение содержимого.</p>
+            <ul>
+              <li><code>header</code> — верхняя часть сайта</li>
+              <li><code>nav</code> — навигационное меню</li>
+              <li><code>main</code> — основное содержимое</li>
+              <li><code>section</code> — тематический раздел</li>
+              <li><code>h1–h3</code> — заголовки</li>
+              <li><code>p</code> — текстовый абзац</li>
+              <li><code>a</code> — ссылка</li>
+              <li><code>button</code> — кнопка</li>
+              <li><code>form</code> — форма</li>
+              <li><code>input</code> — поле ввода</li>
+              <li><code>footer</code> — подвал</li>
+            </ul>
+          </article>
+          <article class="technology-card">
+            <div class="technology-icon css-icon">✳</div>
+            <div class="technology-name">CSS</div>
+            <h3>Визуальное оформление</h3>
+            <p>CSS отвечает за цвета, размеры, расположение и адаптивность.</p>
+            <ul>
+              <li><code>color</code> — цвет текста</li>
+              <li><code>background</code> — фон</li>
+              <li><code>font-family</code> — семейство шрифта</li>
+              <li><code>font-size</code> — размер текста</li>
+              <li><code>margin</code> — внешние отступы</li>
+              <li><code>padding</code> — внутренние отступы</li>
+              <li><code>display</code> — тип отображения</li>
+              <li><code>grid-template-columns</code> — колонки сетки</li>
+              <li><code>gap</code> — расстояние между элементами</li>
+              <li><code>border-radius</code> — скругление</li>
+              <li><code>box-shadow</code> — тень</li>
+              <li><code>max-width</code> — ограничение ширины</li>
+            </ul>
+          </article>
+          <article class="technology-card">
+            <div class="technology-icon js-icon">JS</div>
+            <div class="technology-name">JavaScript</div>
+            <h3>Интерактивность</h3>
+            <p>JavaScript добавляет действия и обработку пользовательского ввода.</p>
+            <ul>
+              <li>Поиск и фильтрация работ</li>
+              <li>Переключение светлой и тёмной темы</li>
+              <li>Открытие подробного описания</li>
+              <li>Интерактивные экраны прототипов</li>
+              <li>Проверка и отправка формы</li>
+              <li>Получение и обработка записей</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section page-wrap notes-section" id="notes">
+      <div class="section-heading">
+        <div>
+          <div class="section-label">07 <span>ДОПОЛНИТЕЛЬНЫЕ МАТЕРИАЛЫ</span></div>
+          <h2>Заметки и <em>обновления</em></h2>
+        </div>
+        <p>Записи загружаются автоматически. Владелец сайта может управлять ими через панель администратора.</p>
+      </div>
+      <div class="notes-grid" id="notesGrid" aria-live="polite">
+        <p class="empty-state">Загрузка материалов…</p>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="page-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-label">08 <span>ПОВТОРЕНИЕ МАТЕРИАЛА</span></div>
+            <h2>Вопросы и <em>ответы</em></h2>
+          </div>
+          <p>Краткие ответы по темам компьютерного оборудования, периферии и безопасной работы.</p>
+        </div>
+        <label class="search-box faq-search">
+          <span>⌕</span>
+          <input id="questionSearch" type="search" placeholder="Поиск по вопросам…" aria-label="Поиск по вопросам">
+        </label>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="page-wrap contact-card">
+        <div class="contact-copy">
+          <div class="section-label">09 <span>ОБРАТНАЯ СВЯЗЬ</span></div>
+          <h2>Давайте<br><em>общаться.</em></h2>
+          <p>Оставьте сообщение через форму. Обязательные поля отмечены звёздочкой.</p>
+          <div class="contact-decoration">✳</div>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <label>Ваше имя <span>*</span>
+            <input name="name" required minlength="2" maxlength="80" placeholder="Как к вам обращаться?">
+          </label>
+          <label>Электронная почта <span>*</span>
+            <input name="email" type="email" required maxlength="120" placeholder="name@example.com">
+          </label>
+          <label>Сообщение <span>*</span>
+            <textarea name="message" required minlength="5" maxlength="2000" rows="4" placeholder="Напишите сообщение…"></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Отправить сообщение <span>↗</span></button>
+          <output class="form-status" id="formStatus" aria-live="polite"></output>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home">
+      <span class="brand-mark">Е</span><span>eva<span class="brand-dot">.</span></span>
+    </a>
+    <div class="footer-info">
+      <span>Макоско Ева</span>
+      <span>WD-2-135 · Веб-дизайн</span>
+      <span>© 2026 · Учебный проект</span>
+    </div>
+    <a class="back-top" href="#home">НАВЕРХ ↑</a>
+  </footer>
+
+  <dialog class="work-dialog" id="workDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="Закрыть">×</button>
+    <div class="dialog-category" id="dialogCategory"></div>
+    <h2 id="dialogTitle"></h2>
+    <div id="dialogBody"></div>
+  </dialog>
+
+  <dialog class="admin-dialog" id="adminDialog" aria-labelledby="adminDialogTitle">
+    <button class="dialog-close" id="adminClose" type="button" aria-label="Закрыть">×</button>
+    <div class="section-label">УПРАВЛЕНИЕ САЙТОМ</div>
+    <h2 id="adminDialogTitle">Панель администратора</h2>
+    <div id="adminAuth">
+      <p>Войдите в аккаунт администратора Supabase.</p>
+      <form id="adminLoginForm">
+        <label>Email<input name="email" type="email" required></label>
+        <label>Пароль<input name="password" type="password" required></label>
+        <button class="button button-primary" type="submit">Войти</button>
+        <output id="adminAuthStatus"></output>
+      </form>
+    </div>
+    <div id="adminWorkspace" hidden>
+      <div class="admin-toolbar">
+        <button class="button button-quiet" id="adminLogout" type="button">Выйти</button>
+        <button class="button button-primary" id="addNote" type="button">Добавить запись</button>
+      </div>
+      <form id="noteForm" hidden>
+        <input type="hidden" name="id">
+        <label>Название<input name="title" required maxlength="120"></label>
+        <label>Категория<input name="category" required maxlength="60"></label>
+        <label>Текст<textarea name="body" required minlength="5" maxlength="1000"></textarea></label>
+        <div class="admin-form-actions">
+          <button class="button button-primary" type="submit">Сохранить</button>
+          <button class="button button-quiet" id="cancelNote" type="button">Отмена</button>
+        </div>
+        <output id="noteStatus"></output>
+      </form>
+      <div class="admin-list" id="adminList"></div>
+      <h3 class="admin-subtitle">Входящие сообщения</h3>
+      <div class="admin-list" id="messagesList"></div>
+    </div>
+  </dialog>
+
+  <button class="admin-launch" id="adminLaunch" type="button" title="Панель администратора" aria-label="Панель администратора">✳</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+  <script type="module" src="blender.js"></script>
+</body>
+</html>
